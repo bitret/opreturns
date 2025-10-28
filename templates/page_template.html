@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+{{HEAD}}
+
+<body>
+  {{HEADER}}
+
+  <main class="page">
+    <article class="opreturn-tx">
+      <p class="tx-header">
+        {{OUTPUT_COUNT}} OP_RETURN output{{PLURAL}} in transaction 
+        <strong>{{TXID_SHORT}}…</strong>
+        in block <strong>{{BLOCK_HEIGHT}}</strong>
+      </p>
+
+      {{OUTPUTS}}
+
+      <div class="tx-explorer-link">
+        <a href="https://mempool.space/tx/{{TXID}}" target="_blank" rel="noopener">
+          View transaction on mempool.space →
+        </a>
+      </div>
+    </article>
+  </main>
+
+  {{FOOTER}}
+</body>
+</html>

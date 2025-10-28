@@ -1,0 +1,20 @@
+<div id="vout-{{VOUT_N}}" class="opreturn-output">
+  <div class="hero-message">
+    <pre>{{DATA_UTF8_DISPLAY}}</pre>
+  </div>
+
+  <div class="meta-details">
+    <span class="tag">vout #{{VOUT_N}}</span>
+    <span>{{SIZE}} bytes</span>
+    {{PROTOCOL_TAG}}
+    <button class="anchor-link" onclick="copyVoutLink(event, '{{TXID}}', {{VOUT_N}})">
+      🔗 
+    </button>
+  </div>
+
+  <div class="data-hex" 
+      data-full="{{FULL_HEX}}" 
+      data-truncated="{{TRUNCATED_HEX}}" 
+      onclick="toggleHex(this)">
+      {{TRUNCATED_HEX}}
+  </div>

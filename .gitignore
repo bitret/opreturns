@@ -1,0 +1,25 @@
+# === Python cache ===
+__pycache__/
+*.pyc
+
+# === Editor ===
+.vscode/
+
+# === Data & Output ===
+data/
+public/
+
+# === Local Config ===
+config.py
+.env
+
+# === OS Junk ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.ini
+
+# === Data files ===
+*.json
+*.json.gz
+*.gz

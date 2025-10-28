@@ -1,0 +1,14 @@
+<div class="search-box">
+    <input type="text" id="search" placeholder="Search text, hex, block, or txid..." autocomplete="off" />
+    <button onclick="clearSearch()">Clear</button>
+</div>
+<div class="filters">
+    <label><input type="checkbox" checked id="filter-readable" onchange="updateFilters()"> Readable Text</label>
+    <label><input type="checkbox" checked id="filter-protocol" onchange="updateFilters()"> Protocol Data</label>
+    <label><input type="checkbox" checked id="filter-binary" onchange="updateFilters()"> Binary/Control</label>
+</div>
+<div class="stats" id="stats">
+    <span>Loading data...</span>
+    <span class="loading"><span></span></span>
+</div>
+<div id="results"></div>
